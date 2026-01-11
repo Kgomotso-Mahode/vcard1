@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kgomotso Mahode - Digital Card</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50; /* Deep blue/grey for text */
+            --secondary-color: #ecf0f1; /* Light grey for background */
+            --accent-color: #3498db; /* A vibrant blue for highlights/buttons */
+            --card-bg: #ffffff; /* White card background */
+            --shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Subtle modern shadow */
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Modern, clean font */
+            background-color: var(--secondary-color);
+            line-height: 1.6;
+            color: var(--primary-color);
+            display: flex;
+            flex-direction: column; /* Added to stack header/main/footer vertically */
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        /* --- Card Container --- */
+        .header-content, .hero-content, #about, #contact, footer {
+            padding: 20px;
+        }
+
+        .header-content {
+            background-color: var(--card-bg);
+            border-radius: 10px 10px 0 0;
+            box-shadow: var(--shadow);
+            max-width: 600px;
+            width: 100%;
+            margin: auto;
+        }
+
+        /* Combine sections into a main card holder for unified styling */
+        main {
+            max-width: 600px;
+            width: 100%;
+            background-color: var(--card-bg);
+            border-radius: 10px;
+            box-shadow: var(--shadow);
+            overflow: hidden; /* Ensures image and footer respect border-radius */
+            margin: 20px 0;
+        }
+
+        /* Adjust HTML structure slightly to use `main` for all sections */
+        /* Wrap all sections after header and before footer in a <main> tag in your HTML */
+
+        /* --- Typography --- */
+        h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        h2 {
+            color: var(--accent-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        /* --- Hero Section & Image --- */
+        #hero {
+            text-align: center;
+            background-color: #ecf0f1;
+            padding-top: 30px;
+        }
+
+        .hero-content h2 {
+            font-size: 1.2rem;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <h1>Kgomotso Mahode</h1>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-content">
+                <h2>Software Developer & Business Analyst</h2>
+                <!-- Updated image source to a relative path -->
+                <img src="c:\Users\allwe\Downloads\8101.jpg" alt="Kgomotso Mahode profile picture">
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Junior Business Analyst and Software Developer with practical exposure in systems analysis, requirements gathering, SQL, UML, BPMN, software testing, and web development. Skilled in translating business needs into actionable functional specifications while supporting Agile delivery. Strong analytical mindset with experience in process modelling, documentation, and data validation. Completed Diploma in ICT (Systems Development) with foundational business experience and product knowledge and committed to continuous learning in advanced Business Analysis practices.</p>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Me</h2>
+            <p>Phone: 081 411 2698</p>
+            <p>Email: mahodekgomotso0303@gmail.com</p>
+            <a href="https://github.com/Kgomotso-Mahode">GitHub</a>
+            <a href="https://www.linkedin.com/in/kgomotso-mahode-341520311 ">LinkedIn</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>© Kgomotso Mahode 2026. All rights reserved.</p>
+    </footer>
+</body>
+</html>
